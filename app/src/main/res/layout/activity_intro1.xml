@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:background="@drawable/background"
+    tools:context="com.crackinthebong.NaziFlyingSaucer.Intro1">
+
+    <Button
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/next"
+        android:layout_margin="5dp"
+        android:id="@+id/tointro2button"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        />
+
+    <Button
+        style="?android:attr/buttonStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/skip"
+        android:id="@+id/skip1button"
+        android:layout_margin="5dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:text="@string/its_1946_the_nazis_took_over_the_world_thanks_to_their_reichsflugscheiben_and_advanced_vergeltungswaffe_3_rocket_defense_system_they_managed_to_fly_to_the_moon_and_established_an_base_there_soon_after_they_did_transfer_all_their_technology_research_and_also_their_flying_saucer_production_facility_over_there_the_resistance_is_planning_an_global_attack_but_you_are_the_only_one_who_has_a_chance_to_get_to_the_moon_and_destroy_their_base"
+        android:id="@+id/Strinq"
+        android:gravity="center"
+        android:layout_above="@+id/tointro2button"
+        android:layout_alignLeft="@+id/skip1button"
+        android:layout_alignStart="@+id/skip1button" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/imageView2"
+        android:src="@drawable/nazis1"
+        android:layout_above="@+id/Strinq"
+        android:layout_alignLeft="@+id/Strinq"
+        android:layout_alignStart="@+id/Strinq" />
+</RelativeLayout>

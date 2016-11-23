@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name" translatable="false">NAZI FLYING SAUCER</string>
+    <string name="its_1946_the_nazis_took_over_the_world_thanks_to_their_reichsflugscheiben_and_advanced_vergeltungswaffe_3_rocket_defense_system_they_managed_to_fly_to_the_moon_and_established_an_base_there_soon_after_they_did_transfer_all_their_technology_research_and_also_their_flying_saucer_production_facility_over_there_the_resistance_is_planning_an_global_attack_but_you_are_the_only_one_who_has_a_chance_to_get_to_the_moon_and_destroy_their_base">Its 1946, the nazis took over the world thanks to their Reichsflugscheiben and advanced Vergeltungswaffe 3 rocket defense system. They managed to fly to the moon and established an base there. Soon after they did transfer all their technology research and also their flying saucer production facility over there. The resistance is planning an global attack, but you are the only one who has a chance to get to the moon and destroy their base.</string>
+    <string name="your_name_is_august_landmesserer_you_are_an_advanced_plane_engineer_two_years_ago_you_got_imprisoned_for_not_applauding_to_adolf_hitlers_speech_in_your_fabric">Your name is August Landmesserer. You are an advanced plane engineer. Two years ago you got imprisoned for not applauding to Adolf Hitlers speech in your fabric.</string>
+    <string name="previous">previous</string>
+    <string name="you_were_sent_to_kz_sachsenhausen_where_the_nazis_established_their_uranium_mines_which_they_need_to_power_their_reactors_on_the_moon">You were sent to kz Sachsenhausen where the nazis established their uranium mines, which they need to power their reactors on the moon.</string>
+    <string name="your_engineering_abilities_saved_your_life_and_you_were_put_in_under_the_command_of_werner_von_brauns_personal_reichsflugscheiben_maintenance_unit">Your engineering abilities saved your life and you were put in under the command of \'Werner von Brauns\' personal Reichsflugscheiben maintenance unit.</string>
+    <string name="early_this_morning_you_managed_to_overwhelm_your_guard_and_take_his_luger_pistol">Early this morning you managed to overwhelm your guard and take his \'Luger\' pistol.</string>
+    <string name="now_you_have_to_fight_your_way_to_the_hangar_take_von_brauns_reichflugscheibe_and_fly_to_the_moon">Now you have to fight your way to the hangar, take \'Von Brauns Reichflugscheibe\' and fly to the moon!</string>
+    <string name="you_reached_the_flugscheibe_now_try_to_not_get_hit_by_meteors_or_vergeltungswaffe_3_rocket_defense_system">You reached the \'Flugscheibe\', now try to not get hit by meteors or \'Vergeltungswaffe 3\' rocket defense system.</string>
+    <string name="start">start</string>
+    <string name="next">next</string>
+    <string name="credits">credits</string>
+    <string name="shop">shop</string>
+    <string name="options">options</string>
+    <string name="skip">skip</string>
+    <string name="achtung_achtung_the_guards_are_alarmed_kill_20_nazis_to_reach_the_flying_saucer">\'Achtung, Achtung!\' The Guards are alarmed! Kill 20 Nazis to reach the Flying Saucer!</string>
+    <string name="skip_this_part">skip this part</string>
+    <string name="distance">"DISTANCE: "</string>
+    <string name="highscore">"HIGHSCORE: "</string>
+    <string name="press_to_start">press to start</string>
+    <string name="instructions">keep pressing to rise!</string>
+    <string name="instructions2">release to fall!</string>
+
+
+</resources>

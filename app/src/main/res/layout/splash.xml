@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:backgroundTintMode="screen"
+    android:theme="@style/Theme.AppCompat.NoActionBar"
+    android:clickable="true"
+    android:id="@+id/menulayout">
+
+
+
+    <ImageView android:id="@+id/splashscreen" android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+
+        android:src="@drawable/startbild"
+        android:layout_gravity="center"
+        android:backgroundTintMode="screen"
+        android:baselineAlignBottom="false"
+        android:cropToPadding="false"
+        android:scaleType="fitXY"
+        android:clickable="true" />
+
+    <ImageView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/naziufo2transparent"
+        android:id="@+id/imageView"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:paddingTop="20dp" />
+
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/imageButton"
+        android:background="@null"
+        android:src="@drawable/transparentbutton"
+        android:layout_centerVertical="true" />
+
+
+</RelativeLayout>
